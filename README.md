@@ -1,4 +1,4 @@
-# job-bot-telegram: a Telegram bot that watches job channels and sends one card per vacancy
+# job-bot-hub: all the vacancies you need from Telegram in one place, one card per vacancy
 
 A personal job-search helper. A Telegram userbot (Telethon) reads public job channels, a regular bot (python-telegram-bot) sends you a card for every relevant vacancy, and you decide what to do with it.
 
