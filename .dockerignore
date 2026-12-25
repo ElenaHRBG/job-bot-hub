@@ -1,0 +1,16 @@
+.env
+*.session
+*.session-journal
+*.db
+*.sqlite
+*.sqlite3
+data/
+google.json
+__pycache__/
+*.pyc
+.git/
+config/*.txt
+
+# Данные бота в memory/ — не код (knowledge_base.py, schema.sql остаются)
+memory/resume.pdf
+memory/pending_jobs.json
