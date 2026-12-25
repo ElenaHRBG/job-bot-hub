@@ -1,0 +1,20 @@
+# Публичные Telegram-каналы для мониторинга (username без @, по одному в строке).
+# Скопируйте этот файл в channels.txt и впишите свой список —
+# channels.txt не публикуется (см. .gitignore).
+#
+# Пример: несколько публичных каналов с вакансиями.
+work_hr
+forhr
+toplevel_job
+hrvacancies_int
+middle_top_vacancies
+vacancies_worldwide
+hrremote_rff
+hr_friends
+remote_jobs_relocate
+relocation_vacancies
+it_jobs_remote
+workremotejob
+jobs_in_europ
+spain_it_jobs
+serbia_jobs
