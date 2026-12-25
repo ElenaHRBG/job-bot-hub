@@ -1,0 +1,9 @@
+services:
+  bot:
+    build: .
+    env_file: .env
+    volumes:
+      - ./memory:/app/memory
+      - ./bot:/app/bot
+      - ./config:/app/config
+    restart: unless-stopped
